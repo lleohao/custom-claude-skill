@@ -1,0 +1,39 @@
+{
+  "skills": {
+    "morden-gh": {
+      "type": "domain",
+      "enforcement": "suggest",
+      "priority": "high",
+      "promptTriggers": {
+        "keywords": [
+          "gh",
+          "github",
+          "github cli",
+          "gh cli",
+          "issue",
+          "pr",
+          "pull request",
+          "pull-request",
+          "merge",
+          "repository",
+          "repo",
+          "clone",
+          "fork",
+          "release",
+          "workflow",
+          "run",
+          "gist",
+          "search",
+          "gh api"
+        ],
+        "intentPatterns": [
+          "\\bgh\\b",
+          "\\bgithub\\b",
+          "(create|open|update|close|review|list|view|checkout).*(pr|pull request|issue|repo|repository)",
+          "(gh|github).*(repo|issue|pr|workflow|run|release|api)",
+          "\\bgh\\s+(api|repo|issue|pr|workflow|run|release|gist)\\b"
+        ]
+      }
+    }
+  }
+}
